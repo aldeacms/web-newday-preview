@@ -1,7 +1,7 @@
-# Preview de Fundación New Day
+# Deprecated
 
-Build estático de revisión para compartir con el cliente. El código fuente vive en el repositorio privado `aldeacms/web-newday`.
+Este repositorio fue una prueba de publicación. La preview vigente está en:
 
-- Sitio: https://aldeacms.github.io/web-newday-preview/
-- Capa de notas: agregar `?notas=1`
-- `robots.txt` bloquea indexación. Las imágenes son referenciales.
+**https://aldeacms.github.io/**
+
+El código fuente vive en el repositorio privado `aldeacms/web-newday`.
